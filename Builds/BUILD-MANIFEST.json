@@ -1,15 +1,15 @@
 {
-  "source_commit": "b814b106e724ed71bd28dc2f90df772804af4b44",
-  "date": "2026-10-22",
+  "source_commit": "0fafa35eb1f59681873ccc894b144d32385733a7",
+  "date": "2026-12-10",
   "unity": "6000.3.22f1",
   "scene_sha256": "5665c8e132a60757de69258e23db7b108e5a1ce1b968a46ca0b9e5eab7e94231",
   "copyright": "TriForge",
-  "windows_result": "Succeeded; 0 errors; Windows-only rebuild for choppable exploration village trees",
+  "windows_result": "Succeeded; 0 errors; faster offline chat",
   "android_result": "Not rebuilt for this Windows-only fix; existing APK retained",
   "windows": {
-    "source_commit": "b814b106e724ed71bd28dc2f90df772804af4b44",
-    "bytes": 1266023820,
-    "file_count": 189,
+    "source_commit": "0fafa35eb1f59681873ccc894b144d32385733a7",
+    "bytes": 1265831756,
+    "file_count": 188,
     "files": [
       {
         "path": "D3D12/D3D12Core.dll",
@@ -117,16 +117,6 @@
         "sha256": "0c56e34c69124510fa8c19e7b4c2ca6c1c4ff460ae19f798dd0ca035809e396d"
       },
       {
-        "path": "Nong Trai - First Harvest_BurstDebugInformation_DoNotShip/Data/Plugins/x86_64/lib_burst_generated.txt",
-        "bytes": 194624,
-        "sha256": "16fef2ea6c2adcd23e11c433901c52b31044b526acddaf02af7b2085e5eaba80"
-      },
-      {
-        "path": "NongTrai.exe",
-        "bytes": 667136,
-        "sha256": "8da50e79b68e979c53cafb639961ca6c34d39bfed8e87b91cf9caf5c12c081fe"
-      },
-      {
         "path": "NongTrai_Data/app.info",
         "bytes": 42,
         "sha256": "2612c350dd5c8e9793587b10d7042081e25e85bf65d80f68d9a4bd36e10ecea2"
@@ -134,12 +124,12 @@
       {
         "path": "NongTrai_Data/boot.config",
         "bytes": 156,
-        "sha256": "0becaaea0f8f09c27d616f1a9df7a8d6954f9b1e67f6152bf08dbf5d21c99774"
+        "sha256": "e9b408a67a6c3e18f059ae22aa8d8cfe99c21ca5b94764f093fa059c298e0b91"
       },
       {
         "path": "NongTrai_Data/globalgamemanagers",
         "bytes": 710324,
-        "sha256": "8403744e1c340bfa6ac4e13285c6c4905e14e795f5e197820fadc69e03c97724"
+        "sha256": "9f23a54f52eb8b7fc5960847bb6a0293935d5c982ff0cb74b370a04349c5ce23"
       },
       {
         "path": "NongTrai_Data/globalgamemanagers.assets",
@@ -158,8 +148,8 @@
       },
       {
         "path": "NongTrai_Data/Managed/Assembly-CSharp.dll",
-        "bytes": 868864,
-        "sha256": "c7c22b4c9009ec306976557cbedc9e19de76a0951b6978b85a6190c939aa914e"
+        "bytes": 871424,
+        "sha256": "1252fc3b673959719a42b49a82eeaf1a4d3ece1cf8d24e9bee9a800a5cd873c9"
       },
       {
         "path": "NongTrai_Data/Managed/Midterm2D.dll",
@@ -869,7 +859,7 @@
       {
         "path": "NongTrai_Data/resources.assets",
         "bytes": 34394428,
-        "sha256": "85e958f9dac8ebc77862f2dd4b70c517680fea9eae018563cbed1d2d8ccf61c3"
+        "sha256": "59456c4779d53ee01908080cb3f3aee19507e9abe625256e95f19e39b528504e"
       },
       {
         "path": "NongTrai_Data/resources.assets.resS",
@@ -947,6 +937,11 @@
         "sha256": "242595e8cf3e8b5e9e8054d5304fd5864ab7f8a0a2a5b2b541d2c096ed64fb63"
       },
       {
+        "path": "NongTrai.exe",
+        "bytes": 667136,
+        "sha256": "8da50e79b68e979c53cafb639961ca6c34d39bfed8e87b91cf9caf5c12c081fe"
+      },
+      {
         "path": "UnityCrashHandler64.exe",
         "bytes": 1669544,
         "sha256": "e427db9fa17c96a9b0084efbfc62164d8560b207856e006445f3649f6bc39d9a"
@@ -963,6 +958,6 @@
     "bytes": 1161801689,
     "sha256": "49176a6a794a50367e073394454eef375d944e54ad61f72b39a71c28a025489d"
   },
-  "runtime_acceptance": "not tested in this branding change",
+  "runtime_acceptance": "Windows build verified; chat latency not measured",
   "physical_android": "not verified"
 }

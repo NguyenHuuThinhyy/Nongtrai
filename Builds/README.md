@@ -1,6 +1,6 @@
-# Tải game — Git main cập nhật Windows 22/10/2026
+# Tải game — Git main cập nhật Windows 10/12/2026
 
-Bản Windows trong `Windows-LocalAI` được build lại từ commit `b814b10` để cho phép đốn cả cây ở Làng ven hồ trong map Khám phá. APK Android giữ nguyên từ bản phát hành 08/10/2026, không được rebuild trong lần cập nhật này.
+Bản Windows trong `Windows-LocalAI` được build từ commit `0fafa35`. Chatbot trả lời ngay các câu hỏi phổ biến có trong hướng dẫn và hiển thị dần câu trả lời khi model chạy. APK và các gói Release bên dưới thuộc bản 08/10/2026.
 
 ## Chạy trực tiếp từ checkout main
 
