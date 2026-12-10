@@ -1,0 +1,58 @@
+[
+  {
+    "text": "Một khu vườn nhỏ, một niềm vui mỗi ngày. Đây là Crop Harvest!",
+    "src": "media/female-narration-00.wav",
+    "start": 0.25,
+    "duration": 5.481708333333334,
+    "voice": "vi-VN-HoaiMyNeural",
+    "tempo": 1.06
+  },
+  {
+    "text": "Gieo hạt, tưới cây, chờ mùa bội thu. Chăm những bạn thú đáng yêu, rồi thong thả câu cá bên hồ.",
+    "src": "media/female-narration-01.wav",
+    "start": 6.1,
+    "duration": 7.850666666666666,
+    "voice": "vi-VN-HoaiMyNeural",
+    "tempo": 1
+  },
+  {
+    "text": "Mang nông sản vào bếp, giao đơn và mở nhà hàng nhỏ của bạn.",
+    "src": "media/female-narration-02.wav",
+    "start": 15.05,
+    "duration": 4.562666666666667,
+    "voice": "vi-VN-HoaiMyNeural",
+    "tempo": 1
+  },
+  {
+    "text": "Thích khám phá hơn một chút? Hãy khai khoáng, xây dựng, rèn vũ khí và thử sức với những quái vật.",
+    "src": "media/female-narration-03.wav",
+    "start": 20.05,
+    "duration": 6.832916666666667,
+    "voice": "vi-VN-HoaiMyNeural",
+    "tempo": 1.0963503649635036
+  },
+  {
+    "text": "Còn có Farm Runner, trò tìm số, mô hình nông trại và trợ lý tiếng Việt nữa nhé!",
+    "src": "media/female-narration-04.wav",
+    "start": 27.25,
+    "duration": 5.978666666666666,
+    "voice": "vi-VN-HoaiMyNeural",
+    "tempo": 1
+  },
+  {
+    "text": "Phát triển bởi Tô Văn Tài, Nguyễn Hữu Thịnh và Nguyễn Quang Trường.",
+    "src": "media/female-narration-05.wav",
+    "start": 35.05,
+    "duration": 4.538666666666667,
+    "voice": "vi-VN-HoaiMyNeural",
+    "tempo": 1
+  },
+  {
+    "text": "Crop Harvest. Cùng mình gieo những niềm vui mới, bạn nhé!",
+    "src": "media/female-narration-06.wav",
+    "start": 40.05,
+    "duration": 4.635020833333333,
+    "voice": "vi-VN-HoaiMyNeural",
+    "tempo": 1.1139784946236557
+  }
+]

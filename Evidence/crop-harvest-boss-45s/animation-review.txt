@@ -1,0 +1,14 @@
+[BrowserManager] Browser launched (HeadlessChrome/152.0.7977.30, screenshot, gl=--use-gl=angle --use-angle=swiftshader, headlessShell=true, platform=win32)
+[initSession:screenshot] page.goto start (0ms)
+[initSession:screenshot] page.goto complete (856ms)
+[HyperFrames] render runtime fps {"canonicalFps":30,"source":"default","rawFpsSource":"default","rawFps":30,"fallbackReason":"missing"}
+[initSession:screenshot] GSAP proxy flush complete (981ms)
+[initSession:screenshot] pollHfReady complete (1020ms)
+[initSession:screenshot] pollSubCompositionTimelines complete (ready) (1042ms)
+[initSession:screenshot] applyVideoMetadataHints complete (1042ms)
+[Browser:WARN] [.WebGL-0x127c00425000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[initSession:screenshot] media + fonts + tailwind ready (12680ms)
+[initSession:screenshot] static-frame dedup: disabled (video+canvas/webgl) (12697ms)
+[Browser:WARN] [.WebGL-0x127c00425000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[Browser:WARN] [.WebGL-0x127c00425000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[Browser:WARN] [.WebGL-0x127c00425000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)

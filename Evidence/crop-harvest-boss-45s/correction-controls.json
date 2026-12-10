@@ -1,0 +1,74 @@
+{
+  "ok": true,
+  "capabilities": {
+    "id": "correction",
+    "description": "Fix exposure, tonal balance, color casts, and saturation.",
+    "controls": [
+      {
+        "key": "exposure",
+        "identity": 0,
+        "min": -2,
+        "max": 2
+      },
+      {
+        "key": "contrast",
+        "identity": 0,
+        "min": -1,
+        "max": 1
+      },
+      {
+        "key": "highlights",
+        "identity": 0,
+        "min": -1,
+        "max": 1
+      },
+      {
+        "key": "shadows",
+        "identity": 0,
+        "min": -1,
+        "max": 1
+      },
+      {
+        "key": "whites",
+        "identity": 0,
+        "min": -1,
+        "max": 1
+      },
+      {
+        "key": "blacks",
+        "identity": 0,
+        "min": -1,
+        "max": 1
+      },
+      {
+        "key": "temperature",
+        "identity": 0,
+        "min": -1,
+        "max": 1
+      },
+      {
+        "key": "tint",
+        "identity": 0,
+        "min": -1,
+        "max": 1
+      },
+      {
+        "key": "vibrance",
+        "identity": 0,
+        "min": -1,
+        "max": 1
+      },
+      {
+        "key": "saturation",
+        "identity": 0,
+        "min": -1,
+        "max": 1
+      }
+    ]
+  },
+  "_meta": {
+    "version": "0.8.141",
+    "latestVersion": "0.8.141",
+    "updateAvailable": false
+  }
+}

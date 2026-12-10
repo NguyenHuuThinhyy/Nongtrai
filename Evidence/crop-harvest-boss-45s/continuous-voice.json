@@ -1,0 +1,826 @@
+{
+  "start": 0.6,
+  "duration": 43.785,
+  "src": "media/village-story-female-en.wav",
+  "boundaries": [
+    {
+      "offset": 0.087041,
+      "duration": 0.111125,
+      "text": "I"
+    },
+    {
+      "offset": 0.207416,
+      "duration": 0.203708,
+      "text": "came"
+    },
+    {
+      "offset": 0.420375,
+      "duration": 0.166666,
+      "text": "here"
+    },
+    {
+      "offset": 0.596291,
+      "duration": 0.24075,
+      "text": "looking"
+    },
+    {
+      "offset": 0.846291,
+      "duration": 0.101833,
+      "text": "for"
+    },
+    {
+      "offset": 0.957416,
+      "duration": 0.0462909,
+      "text": "a"
+    },
+    {
+      "offset": 1.012958,
+      "duration": 0.175916,
+      "text": "little"
+    },
+    {
+      "offset": 1.198166,
+      "duration": 0.2685,
+      "text": "peace"
+    },
+    {
+      "offset": 1.475916,
+      "duration": 0.092583,
+      "text": "and"
+    },
+    {
+      "offset": 1.577791,
+      "duration": 0.0462909,
+      "text": "a"
+    },
+    {
+      "offset": 1.633333,
+      "duration": 0.194458,
+      "text": "fresh"
+    },
+    {
+      "offset": 1.837041,
+      "duration": 0.305541,
+      "text": "start"
+    },
+    {
+      "offset": 2.364833,
+      "duration": 0.0462909,
+      "text": "I"
+    },
+    {
+      "offset": 2.420375,
+      "duration": 0.342583,
+      "text": "planted"
+    },
+    {
+      "offset": 2.772208,
+      "duration": 0.324083,
+      "text": "seeds"
+    },
+    {
+      "offset": 3.253708,
+      "duration": 0.277791,
+      "text": "gathered"
+    },
+    {
+      "offset": 3.54075,
+      "duration": 0.25,
+      "text": "golden"
+    },
+    {
+      "offset": 3.8,
+      "duration": 0.398166,
+      "text": "harvests"
+    },
+    {
+      "offset": 4.207416,
+      "duration": 0.148166,
+      "text": "and"
+    },
+    {
+      "offset": 4.364833,
+      "duration": 0.222208,
+      "text": "cared"
+    },
+    {
+      "offset": 4.596291,
+      "duration": 0.092583,
+      "text": "for"
+    },
+    {
+      "offset": 4.698166,
+      "duration": 0.129625,
+      "text": "my"
+    },
+    {
+      "offset": 4.837041,
+      "duration": 0.416666,
+      "text": "animals"
+    },
+    {
+      "offset": 5.503708,
+      "duration": 0.277791,
+      "text": "watching"
+    },
+    {
+      "offset": 5.79075,
+      "duration": 0.129625,
+      "text": "this"
+    },
+    {
+      "offset": 5.929625,
+      "duration": 0.25925,
+      "text": "quiet"
+    },
+    {
+      "offset": 6.198166,
+      "duration": 0.305541,
+      "text": "village"
+    },
+    {
+      "offset": 6.512958,
+      "duration": 0.296291,
+      "text": "slowly"
+    },
+    {
+      "offset": 6.8185,
+      "duration": 0.212958,
+      "text": "become"
+    },
+    {
+      "offset": 7.04075,
+      "duration": 0.101833,
+      "text": "my"
+    },
+    {
+      "offset": 7.151833,
+      "duration": 0.277791,
+      "text": "home"
+    },
+    {
+      "offset": 7.661125,
+      "duration": 0.083333,
+      "text": "There"
+    },
+    {
+      "offset": 7.753708,
+      "duration": 0.083333,
+      "text": "were"
+    },
+    {
+      "offset": 7.846291,
+      "duration": 0.212958,
+      "text": "fish"
+    },
+    {
+      "offset": 8.0685,
+      "duration": 0.074083,
+      "text": "to"
+    },
+    {
+      "offset": 8.151833,
+      "duration": 0.333333,
+      "text": "catch"
+    },
+    {
+      "offset": 8.651833,
+      "duration": 0.222208,
+      "text": "warm"
+    },
+    {
+      "offset": 8.883333,
+      "duration": 0.25,
+      "text": "meals"
+    },
+    {
+      "offset": 9.142583,
+      "duration": 0.074083,
+      "text": "to"
+    },
+    {
+      "offset": 9.225916,
+      "duration": 0.185166,
+      "text": "cook"
+    },
+    {
+      "offset": 9.420375,
+      "duration": 0.064833,
+      "text": "and"
+    },
+    {
+      "offset": 9.494458,
+      "duration": 0.25,
+      "text": "orders"
+    },
+    {
+      "offset": 9.753708,
+      "duration": 0.064833,
+      "text": "to"
+    },
+    {
+      "offset": 9.827791,
+      "duration": 0.342583,
+      "text": "deliver"
+    },
+    {
+      "offset": 10.407416,
+      "duration": 0.2315,
+      "text": "every"
+    },
+    {
+      "offset": 10.648166,
+      "duration": 0.24075,
+      "text": "small"
+    },
+    {
+      "offset": 10.898166,
+      "duration": 0.277791,
+      "text": "task"
+    },
+    {
+      "offset": 11.185166,
+      "duration": 0.157416,
+      "text": "gave"
+    },
+    {
+      "offset": 11.351833,
+      "duration": 0.083333,
+      "text": "me"
+    },
+    {
+      "offset": 11.444458,
+      "duration": 0.277791,
+      "text": "another"
+    },
+    {
+      "offset": 11.7315,
+      "duration": 0.222208,
+      "text": "reason"
+    },
+    {
+      "offset": 11.962958,
+      "duration": 0.055541,
+      "text": "to"
+    },
+    {
+      "offset": 12.027791,
+      "duration": 0.305541,
+      "text": "stay"
+    },
+    {
+      "offset": 12.564833,
+      "duration": 0.111125,
+      "text": "Then"
+    },
+    {
+      "offset": 12.685166,
+      "duration": 0.0462909,
+      "text": "the"
+    },
+    {
+      "offset": 12.74075,
+      "duration": 0.194458,
+      "text": "mist"
+    },
+    {
+      "offset": 12.944458,
+      "duration": 0.407416,
+      "text": "arrived"
+    },
+    {
+      "offset": 13.574083,
+      "duration": 0.083333,
+      "text": "the"
+    },
+    {
+      "offset": 13.666666,
+      "duration": 0.287041,
+      "text": "fields"
+    },
+    {
+      "offset": 13.962958,
+      "duration": 0.157416,
+      "text": "went"
+    },
+    {
+      "offset": 14.129625,
+      "duration": 0.388875,
+      "text": "silent"
+    },
+    {
+      "offset": 14.7315,
+      "duration": 0.092583,
+      "text": "and"
+    },
+    {
+      "offset": 14.833333,
+      "duration": 0.314833,
+      "text": "something"
+    },
+    {
+      "offset": 15.157416,
+      "duration": 0.25925,
+      "text": "ancient"
+    },
+    {
+      "offset": 15.425916,
+      "duration": 0.185166,
+      "text": "woke"
+    },
+    {
+      "offset": 15.620375,
+      "duration": 0.2685,
+      "text": "beyond"
+    },
+    {
+      "offset": 15.898166,
+      "duration": 0.0462909,
+      "text": "the"
+    },
+    {
+      "offset": 15.953708,
+      "duration": 0.333333,
+      "text": "trees"
+    },
+    {
+      "offset": 16.472208,
+      "duration": 0.055541,
+      "text": "A"
+    },
+    {
+      "offset": 16.537041,
+      "duration": 0.333333,
+      "text": "towering"
+    },
+    {
+      "offset": 16.879625,
+      "duration": 0.2685,
+      "text": "golem"
+    },
+    {
+      "offset": 17.157416,
+      "duration": 0.351833,
+      "text": "emerged"
+    },
+    {
+      "offset": 17.5185,
+      "duration": 0.101833,
+      "text": "from"
+    },
+    {
+      "offset": 17.629625,
+      "duration": 0.0462909,
+      "text": "the"
+    },
+    {
+      "offset": 17.685166,
+      "duration": 0.462958,
+      "text": "shadows"
+    },
+    {
+      "offset": 18.333333,
+      "duration": 0.055541,
+      "text": "I"
+    },
+    {
+      "offset": 18.398166,
+      "duration": 0.2685,
+      "text": "reached"
+    },
+    {
+      "offset": 18.675916,
+      "duration": 0.083333,
+      "text": "for"
+    },
+    {
+      "offset": 18.7685,
+      "duration": 0.111125,
+      "text": "my"
+    },
+    {
+      "offset": 18.888875,
+      "duration": 0.333333,
+      "text": "sword"
+    },
+    {
+      "offset": 19.435166,
+      "duration": 0.157416,
+      "text": "took"
+    },
+    {
+      "offset": 19.601833,
+      "duration": 0.055541,
+      "text": "a"
+    },
+    {
+      "offset": 19.666666,
+      "duration": 0.25925,
+      "text": "breath"
+    },
+    {
+      "offset": 19.935166,
+      "duration": 0.120375,
+      "text": "and"
+    },
+    {
+      "offset": 20.064833,
+      "duration": 0.277791,
+      "text": "stepped"
+    },
+    {
+      "offset": 20.351833,
+      "duration": 0.148166,
+      "text": "into"
+    },
+    {
+      "offset": 20.50925,
+      "duration": 0.138875,
+      "text": "its"
+    },
+    {
+      "offset": 20.657416,
+      "duration": 0.25925,
+      "text": "path"
+    },
+    {
+      "offset": 21.064833,
+      "duration": 0.287041,
+      "text": "I"
+    },
+    {
+      "offset": 22.0,
+      "duration": 0.333333,
+      "text": "slipped"
+    },
+    {
+      "offset": 22.342583,
+      "duration": 0.25,
+      "text": "past"
+    },
+    {
+      "offset": 22.601833,
+      "duration": 0.120375,
+      "text": "its"
+    },
+    {
+      "offset": 22.7315,
+      "duration": 0.342583,
+      "text": "fists"
+    },
+    {
+      "offset": 23.222208,
+      "duration": 0.166666,
+      "text": "cut"
+    },
+    {
+      "offset": 23.398166,
+      "duration": 0.101833,
+      "text": "through"
+    },
+    {
+      "offset": 23.50925,
+      "duration": 0.083333,
+      "text": "the"
+    },
+    {
+      "offset": 23.601833,
+      "duration": 0.25925,
+      "text": "ice"
+    },
+    {
+      "offset": 23.870375,
+      "duration": 0.111125,
+      "text": "and"
+    },
+    {
+      "offset": 23.99075,
+      "duration": 0.24075,
+      "text": "struck"
+    },
+    {
+      "offset": 24.24075,
+      "duration": 0.24075,
+      "text": "back"
+    },
+    {
+      "offset": 24.611125,
+      "duration": 0.416666,
+      "text": "faster"
+    },
+    {
+      "offset": 25.148166,
+      "duration": 0.379625,
+      "text": "closer"
+    },
+    {
+      "offset": 25.675916,
+      "duration": 0.120375,
+      "text": "one"
+    },
+    {
+      "offset": 25.805541,
+      "duration": 0.166666,
+      "text": "more"
+    },
+    {
+      "offset": 25.9815,
+      "duration": 0.222208,
+      "text": "hit"
+    },
+    {
+      "offset": 26.342583,
+      "duration": 0.055541,
+      "text": "I"
+    },
+    {
+      "offset": 26.407416,
+      "duration": 0.111125,
+      "text": "had"
+    },
+    {
+      "offset": 26.527791,
+      "duration": 0.222208,
+      "text": "found"
+    },
+    {
+      "offset": 26.75925,
+      "duration": 0.101833,
+      "text": "my"
+    },
+    {
+      "offset": 26.870375,
+      "duration": 0.194458,
+      "text": "home"
+    },
+    {
+      "offset": 27.074083,
+      "duration": 0.2315,
+      "text": "here"
+    },
+    {
+      "offset": 27.50925,
+      "duration": 0.083333,
+      "text": "and"
+    },
+    {
+      "offset": 27.601833,
+      "duration": 0.0370409,
+      "text": "I"
+    },
+    {
+      "offset": 27.648166,
+      "duration": 0.120375,
+      "text": "was"
+    },
+    {
+      "offset": 27.777791,
+      "duration": 0.175916,
+      "text": "going"
+    },
+    {
+      "offset": 27.962958,
+      "duration": 0.064833,
+      "text": "to"
+    },
+    {
+      "offset": 28.037041,
+      "duration": 0.314833,
+      "text": "protect"
+    },
+    {
+      "offset": 28.361125,
+      "duration": 0.129625,
+      "text": "it"
+    },
+    {
+      "offset": 28.629625,
+      "duration": 0.111125,
+      "text": "In"
+    },
+    {
+      "offset": 28.75,
+      "duration": 0.222208,
+      "text": "Crop"
+    },
+    {
+      "offset": 28.9815,
+      "duration": 0.388875,
+      "text": "Harvest"
+    },
+    {
+      "offset": 29.527791,
+      "duration": 0.157416,
+      "text": "grow"
+    },
+    {
+      "offset": 29.694458,
+      "duration": 0.129625,
+      "text": "your"
+    },
+    {
+      "offset": 29.833333,
+      "duration": 0.324083,
+      "text": "village"
+    },
+    {
+      "offset": 30.324083,
+      "duration": 0.388875,
+      "text": "uncover"
+    },
+    {
+      "offset": 30.722208,
+      "duration": 0.120375,
+      "text": "its"
+    },
+    {
+      "offset": 30.851833,
+      "duration": 0.324083,
+      "text": "secrets"
+    },
+    {
+      "offset": 31.185166,
+      "duration": 0.111125,
+      "text": "and"
+    },
+    {
+      "offset": 31.305541,
+      "duration": 0.212958,
+      "text": "fight"
+    },
+    {
+      "offset": 31.527791,
+      "duration": 0.074083,
+      "text": "for"
+    },
+    {
+      "offset": 31.611125,
+      "duration": 0.064833,
+      "text": "the"
+    },
+    {
+      "offset": 31.685166,
+      "duration": 0.212958,
+      "text": "world"
+    },
+    {
+      "offset": 31.907416,
+      "duration": 0.074083,
+      "text": "you"
+    },
+    {
+      "offset": 31.99075,
+      "duration": 0.222208,
+      "text": "build"
+    },
+    {
+      "offset": 32.435166,
+      "duration": 0.194458,
+      "text": "come"
+    },
+    {
+      "offset": 32.638875,
+      "duration": 0.212958,
+      "text": "find"
+    },
+    {
+      "offset": 32.861125,
+      "duration": 0.083333,
+      "text": "your"
+    },
+    {
+      "offset": 32.953708,
+      "duration": 0.342583,
+      "text": "courage"
+    },
+    {
+      "offset": 33.305541,
+      "duration": 0.101833,
+      "text": "and"
+    },
+    {
+      "offset": 33.416666,
+      "duration": 0.222208,
+      "text": "begin"
+    },
+    {
+      "offset": 33.648166,
+      "duration": 0.129625,
+      "text": "your"
+    },
+    {
+      "offset": 33.787041,
+      "duration": 0.138875,
+      "text": "own"
+    },
+    {
+      "offset": 33.935166,
+      "duration": 0.407416,
+      "text": "story"
+    }
+  ],
+  "rate": "+35%",
+  "pitch": "+2Hz",
+  "words": 143,
+  "wordsPerMinute": 195.9575196985269,
+  "sceneAligned": true,
+  "silenceTightening": [
+    {
+      "phrase": 0,
+      "removed": [
+        [
+          3.100563,
+          3.341
+        ]
+      ],
+      "tempo": 0.9280342711762947
+    },
+    {
+      "phrase": 1,
+      "removed": [
+        [
+          3.2925,
+          3.542729
+        ]
+      ],
+      "tempo": 0.9575270186159678
+    },
+    {
+      "phrase": 2,
+      "removed": [
+        [
+          1.3631870000000001,
+          1.587667
+        ],
+        [
+          4.007083,
+          4.358479
+        ],
+        [
+          7.406187999999999,
+          7.592
+        ]
+      ],
+      "tempo": 0.899669608359677
+    },
+    {
+      "phrase": 3,
+      "removed": [
+        [
+          0.9802919999999999,
+          1.198771
+        ],
+        [
+          2.309354,
+          2.495833
+        ]
+      ],
+      "tempo": 0.9088752625262528
+    },
+    {
+      "phrase": 4,
+      "removed": [
+        [
+          2.304562,
+          2.478667
+        ],
+        [
+          3.72725,
+          3.967792
+        ]
+      ],
+      "tempo": 0.9314600550964186
+    },
+    {
+      "phrase": 5,
+      "removed": [
+        [
+          0.392375,
+          1.193292
+        ]
+      ],
+      "tempo": 0.9112950862037137
+    },
+    {
+      "phrase": 6,
+      "removed": [
+        [
+          0.9250419999999999,
+          1.104875
+        ],
+        [
+          4.293792,
+          4.519083
+        ],
+        [
+          6.733791999999999,
+          7.438
+        ]
+      ],
+      "tempo": 0.8508587657972578
+    }
+  ],
+  "voice": "en-US-AriaNeural",
+  "gender": "female",
+  "provider": "Edge TTS"
+}

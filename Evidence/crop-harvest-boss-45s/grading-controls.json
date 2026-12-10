@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "capabilities": {
+    "id": "grading",
+    "description": "Shape media after primary correction with wheels, curves, HSL secondaries, and an optional user-owned LUT.",
+    "order": [
+      "adjust",
+      "wheels",
+      "curves",
+      "hueCurves",
+      "secondaries",
+      "lut",
+      "details",
+      "effects"
+    ],
+    "discover": [
+      "wheels",
+      "curves",
+      "hue-curves",
+      "secondary",
+      "scopes",
+      "lut"
+    ]
+  },
+  "_meta": {
+    "version": "0.8.141",
+    "latestVersion": "0.8.141",
+    "updateAvailable": false
+  }
+}
