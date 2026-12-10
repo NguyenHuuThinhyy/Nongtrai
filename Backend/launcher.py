@@ -96,6 +96,12 @@ def find_game(project):
         candidate = project / relative
         if candidate.is_file():
             return candidate
+    local_builds = [
+        candidate for candidate in (project / "Builds").glob("Windows-Latest-*/NongTrai.exe")
+        if candidate.is_file()
+    ]
+    if local_builds:
+        return max(local_builds, key=lambda candidate: candidate.stat().st_mtime_ns)
     raise RuntimeError("Thieu game. Giai nen day du goi Windows, giu EXE, Data, DLL va Backend.")
 
 

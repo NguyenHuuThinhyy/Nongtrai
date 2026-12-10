@@ -1,0 +1,83 @@
+{
+  "ok": true,
+  "capabilities": {
+    "version": 2,
+    "targetTags": [
+      "img",
+      "video"
+    ],
+    "colorSpace": "rec709",
+    "families": [
+      {
+        "id": "correction",
+        "label": "Adjust",
+        "description": "Fix exposure, tonal balance, color casts, and saturation."
+      },
+      {
+        "id": "grading",
+        "label": "Color Grading",
+        "description": "Shape tonal color with wheels, RGB and hue curves, and selective HSL correction."
+      },
+      {
+        "id": "presets",
+        "label": "Presets",
+        "description": "Apply a tested starting point, then tune only when the source or intent requires it."
+      },
+      {
+        "id": "finishing",
+        "label": "Finish",
+        "description": "Shape vignette and deterministic film grain."
+      },
+      {
+        "id": "essentials",
+        "label": "Essentials",
+        "description": "Common optical, focus, and privacy-oriented primitives."
+      },
+      {
+        "id": "retro-glitch",
+        "label": "Retro & Glitch",
+        "description": "Tape, film, CRT, channel separation, and digital disruption."
+      },
+      {
+        "id": "print",
+        "label": "Print",
+        "description": "Halftone, limited-ink, dither, and screen-print rendering."
+      },
+      {
+        "id": "art",
+        "label": "Art",
+        "description": "ASCII, engraved, crosshatched, and painterly rendering."
+      },
+      {
+        "id": "palettes",
+        "label": "Palettes",
+        "description": "Reusable two-to-six-color palettes for compatible art effects."
+      },
+      {
+        "id": "animation",
+        "label": "Animation",
+        "description": "Seek-safe CSS properties that registered GSAP timelines may animate."
+      },
+      {
+        "id": "lut",
+        "label": "Custom LUT",
+        "description": "Apply a user-owned 3D .cube LUT."
+      },
+      {
+        "id": "overlays",
+        "label": "Overlays",
+        "description": "Install authored HUD, light-leak, flash, or freeze-frame overlay blocks.",
+        "owner": "registry"
+      }
+    ],
+    "discovery": {
+      "detail": "Use --capability <family-or-item> for exact controls and examples.",
+      "full": "Use --all only for tooling or exhaustive inspection."
+    }
+  },
+  "_meta": {
+    "version": "0.8.141",
+    "latestVersion": "0.8.141",
+    "updateAvailable": false
+  }
+}

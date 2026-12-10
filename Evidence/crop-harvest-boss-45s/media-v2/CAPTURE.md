@@ -1,0 +1,1 @@
+Live Unity 6000.3.22f1, source 9eae2bc. 45s 1080p24. Real surface golem AI and sword Hit damage/cooldown. Directed camera and dodge teleport choreography; demo sword bonusDamage12; health refill when low. Sunset/fog staged for atmosphere. No save called. Effects are cinematic overlays, not shipped gameplay.

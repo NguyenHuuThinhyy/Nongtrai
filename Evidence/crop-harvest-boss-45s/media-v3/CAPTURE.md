@@ -1,0 +1,1 @@
+Live Unity directed demo, source 9eae2bc. 45s 1080p24. Real boss AI and sword damage; unsaved staged equipment, health, fog/camera. Added trailer-only procedural sword combos/dodge pose, two-arm golem windup and slam, orbiting ice shards and radial shockwave. No gameplay save or shipped abilities changed.

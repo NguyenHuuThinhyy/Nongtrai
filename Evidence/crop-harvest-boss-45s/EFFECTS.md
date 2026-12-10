@@ -1,0 +1,2 @@
+# Combat effects
+82 recorded runtime events; 19 selected impact accents. All are remapped from source time into the recut timeline at each authored playback rate. Camera-shake uses registry implementation; punch uses separate inner wrapper; RGB glitch uses ghost copy offsets from registry recipe. Grain-overlay noise reused, animation converted to paused GSAP seek-safe timeline. Score is original locally synthesized at 166 BPM, layered drone/percussion/ostinato; SFX synthesized on selected real sword hit/slam times. No copyrighted Spotify audio.

@@ -1,0 +1,47 @@
+1
+00:00:00,250 --> 00:00:04,045
+A little garden. A little joy, every day.
+
+2
+00:00:04,045 --> 00:00:05,732
+Welcome to Crop Harvest!
+
+3
+00:00:06,100 --> 00:00:09,091
+Plant, water, and watch your harvest grow.
+
+4
+00:00:09,091 --> 00:00:13,951
+Care for your furry friends, then unwind by the pond.
+
+5
+00:00:15,050 --> 00:00:19,613
+Cook with your harvest, fill orders, and run your own restaurant.
+
+6
+00:00:20,050 --> 00:00:22,002
+Ready for a little adventure?
+
+7
+00:00:22,002 --> 00:00:26,883
+Mine, build, forge weapons, and take on monsters.
+
+8
+00:00:27,250 --> 00:00:29,575
+Try Farm Runner and the number game.
+
+9
+00:00:29,575 --> 00:00:33,229
+Explore the farm model and your Vietnamese assistant, too!
+
+10
+00:00:35,050 --> 00:00:39,589
+Developed by Tô Văn Tài, Nguyễn Hữu Thịnh, and Nguyễn Quang Trường.
+
+11
+00:00:40,050 --> 00:00:40,893
+Crop Harvest.
+
+12
+00:00:40,893 --> 00:00:44,685
+Let’s grow a little happiness together!

@@ -1,0 +1,419 @@
+{
+    "events": [
+        {
+            "time": 7.75,
+            "kind": "slam",
+            "health": 2400
+        },
+        {
+            "time": 8.041666984558106,
+            "kind": "strike",
+            "health": 2364
+        },
+        {
+            "time": 8.375,
+            "kind": "strike",
+            "health": 2328
+        },
+        {
+            "time": 8.708333015441895,
+            "kind": "strike",
+            "health": 2292
+        },
+        {
+            "time": 9.041666984558106,
+            "kind": "strike",
+            "health": 2256
+        },
+        {
+            "time": 9.916666984558106,
+            "kind": "strike",
+            "health": 2220
+        },
+        {
+            "time": 9.916666984558106,
+            "kind": "slam",
+            "health": 2220
+        },
+        {
+            "time": 10.25,
+            "kind": "strike",
+            "health": 2184
+        },
+        {
+            "time": 10.583333015441895,
+            "kind": "strike",
+            "health": 2148
+        },
+        {
+            "time": 10.916666984558106,
+            "kind": "strike",
+            "health": 2112
+        },
+        {
+            "time": 11.25,
+            "kind": "strike",
+            "health": 2076
+        },
+        {
+            "time": 12.041666984558106,
+            "kind": "strike",
+            "health": 2040
+        },
+        {
+            "time": 12.041666984558106,
+            "kind": "slam",
+            "health": 2040
+        },
+        {
+            "time": 12.375,
+            "kind": "strike",
+            "health": 2004
+        },
+        {
+            "time": 12.708333015441895,
+            "kind": "strike",
+            "health": 1968
+        },
+        {
+            "time": 13.041666984558106,
+            "kind": "strike",
+            "health": 1932
+        },
+        {
+            "time": 13.375,
+            "kind": "strike",
+            "health": 1896
+        },
+        {
+            "time": 14.208333015441895,
+            "kind": "strike",
+            "health": 1860
+        },
+        {
+            "time": 14.208333015441895,
+            "kind": "slam",
+            "health": 1860
+        },
+        {
+            "time": 14.541666984558106,
+            "kind": "strike",
+            "health": 1824
+        },
+        {
+            "time": 14.875,
+            "kind": "strike",
+            "health": 1788
+        },
+        {
+            "time": 15.208333015441895,
+            "kind": "strike",
+            "health": 1752
+        },
+        {
+            "time": 15.541666984558106,
+            "kind": "strike",
+            "health": 1716
+        },
+        {
+            "time": 16.33333396911621,
+            "kind": "strike",
+            "health": 1680
+        },
+        {
+            "time": 16.33333396911621,
+            "kind": "slam",
+            "health": 1680
+        },
+        {
+            "time": 16.66666603088379,
+            "kind": "strike",
+            "health": 1644
+        },
+        {
+            "time": 17.0,
+            "kind": "strike",
+            "health": 1608
+        },
+        {
+            "time": 17.33333396911621,
+            "kind": "strike",
+            "health": 1572
+        },
+        {
+            "time": 17.66666603088379,
+            "kind": "strike",
+            "health": 1536
+        },
+        {
+            "time": 18.45833396911621,
+            "kind": "strike",
+            "health": 1500
+        },
+        {
+            "time": 18.45833396911621,
+            "kind": "slam",
+            "health": 1500
+        },
+        {
+            "time": 18.79166603088379,
+            "kind": "strike",
+            "health": 1464
+        },
+        {
+            "time": 19.125,
+            "kind": "strike",
+            "health": 1428
+        },
+        {
+            "time": 19.45833396911621,
+            "kind": "strike",
+            "health": 1392
+        },
+        {
+            "time": 19.79166603088379,
+            "kind": "strike",
+            "health": 1356
+        },
+        {
+            "time": 20.625,
+            "kind": "strike",
+            "health": 1320
+        },
+        {
+            "time": 20.625,
+            "kind": "slam",
+            "health": 1320
+        },
+        {
+            "time": 20.95833396911621,
+            "kind": "strike",
+            "health": 1284
+        },
+        {
+            "time": 21.29166603088379,
+            "kind": "strike",
+            "health": 1248
+        },
+        {
+            "time": 21.625,
+            "kind": "strike",
+            "health": 1212
+        },
+        {
+            "time": 21.95833396911621,
+            "kind": "strike",
+            "health": 1176
+        },
+        {
+            "time": 22.625,
+            "kind": "strike",
+            "health": 1140
+        },
+        {
+            "time": 22.625,
+            "kind": "slam",
+            "health": 1140
+        },
+        {
+            "time": 22.95833396911621,
+            "kind": "strike",
+            "health": 1104
+        },
+        {
+            "time": 23.29166603088379,
+            "kind": "strike",
+            "health": 1068
+        },
+        {
+            "time": 23.625,
+            "kind": "strike",
+            "health": 1032
+        },
+        {
+            "time": 24.29166603088379,
+            "kind": "strike",
+            "health": 996
+        },
+        {
+            "time": 24.29166603088379,
+            "kind": "slam",
+            "health": 996
+        },
+        {
+            "time": 24.625,
+            "kind": "strike",
+            "health": 960
+        },
+        {
+            "time": 24.95833396911621,
+            "kind": "strike",
+            "health": 924
+        },
+        {
+            "time": 25.29166603088379,
+            "kind": "strike",
+            "health": 888
+        },
+        {
+            "time": 26.0,
+            "kind": "strike",
+            "health": 852
+        },
+        {
+            "time": 26.0,
+            "kind": "slam",
+            "health": 852
+        },
+        {
+            "time": 26.33333396911621,
+            "kind": "strike",
+            "health": 816
+        },
+        {
+            "time": 26.66666603088379,
+            "kind": "strike",
+            "health": 780
+        },
+        {
+            "time": 27.0,
+            "kind": "strike",
+            "health": 744
+        },
+        {
+            "time": 27.66666603088379,
+            "kind": "strike",
+            "health": 708
+        },
+        {
+            "time": 27.66666603088379,
+            "kind": "slam",
+            "health": 708
+        },
+        {
+            "time": 28.0,
+            "kind": "strike",
+            "health": 672
+        },
+        {
+            "time": 28.33333396911621,
+            "kind": "strike",
+            "health": 636
+        },
+        {
+            "time": 28.66666603088379,
+            "kind": "strike",
+            "health": 600
+        },
+        {
+            "time": 29.33333396911621,
+            "kind": "strike",
+            "health": 564
+        },
+        {
+            "time": 29.33333396911621,
+            "kind": "slam",
+            "health": 564
+        },
+        {
+            "time": 29.66666603088379,
+            "kind": "strike",
+            "health": 528
+        },
+        {
+            "time": 30.0,
+            "kind": "strike",
+            "health": 492
+        },
+        {
+            "time": 30.33333396911621,
+            "kind": "strike",
+            "health": 456
+        },
+        {
+            "time": 31.0,
+            "kind": "strike",
+            "health": 420
+        },
+        {
+            "time": 31.0,
+            "kind": "slam",
+            "health": 420
+        },
+        {
+            "time": 31.33333396911621,
+            "kind": "strike",
+            "health": 384
+        },
+        {
+            "time": 31.66666603088379,
+            "kind": "strike",
+            "health": 348
+        },
+        {
+            "time": 32.0,
+            "kind": "strike",
+            "health": 312
+        },
+        {
+            "time": 32.66666793823242,
+            "kind": "strike",
+            "health": 276
+        },
+        {
+            "time": 32.66666793823242,
+            "kind": "slam",
+            "health": 276
+        },
+        {
+            "time": 33.0,
+            "kind": "strike",
+            "health": 240
+        },
+        {
+            "time": 33.33333206176758,
+            "kind": "strike",
+            "health": 204
+        },
+        {
+            "time": 33.66666793823242,
+            "kind": "strike",
+            "health": 168
+        },
+        {
+            "time": 34.33333206176758,
+            "kind": "strike",
+            "health": 132
+        },
+        {
+            "time": 34.33333206176758,
+            "kind": "slam",
+            "health": 132
+        },
+        {
+            "time": 34.66666793823242,
+            "kind": "strike",
+            "health": 96
+        },
+        {
+            "time": 35.0,
+            "kind": "strike",
+            "health": 60
+        },
+        {
+            "time": 35.33333206176758,
+            "kind": "strike",
+            "health": 24
+        },
+        {
+            "time": 36.04166793823242,
+            "kind": "strike",
+            "health": -12
+        },
+        {
+            "time": 36.04166793823242,
+            "kind": "slam",
+            "health": -12
+        }
+    ]
+}
