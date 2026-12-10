@@ -128,7 +128,27 @@ namespace NongTrai
         public bool HandleEscape(){if(!ready)return false;if(ChatPanel.activeSelf||ConnectionPanel.activeSelf||TouchMenu.activeSelf){Close();return true;}if(FarmAR.Instance!=null&&FarmAR.Instance.Active){FarmAR.Instance.Close();return true;}return false;}
         public void Close(){StopLocalChat();if(ChatPanel!=null)ChatPanel.SetActive(false);if(ConnectionPanel!=null)ConnectionPanel.SetActive(false);if(TouchMenu!=null)TouchMenu.SetActive(false);if(FarmAR.Instance!=null&&FarmAR.Instance.Active)FarmAR.Instance.ReturnFromChat();else hud.Resume();}
         string CurrentContext(){var plot=hud.interaction.Plot;return plot!=null?plot.Description:AdventureBag.Instance==null?"":"Đang cầm: "+AdventureBag.Instance.Name(AdventureBag.Instance.Item);}
-        public void Send(){if(busy||string.IsNullOrWhiteSpace(input.text))return;manualVisible=false;EnsureLocalChat();string question=input.text.Trim();if(question.Length>800){RenderChat("Câu hỏi tối đa 800 ký tự.");return;}input.text="";chatRoutine=StartCoroutine(Chat(question));}
+        public void Send()
+        {
+            if(busy||string.IsNullOrWhiteSpace(input.text))return;
+            manualVisible=false;
+            string question=input.text.Trim();
+            if(question.Length>800){RenderChat("Câu hỏi tối đa 800 ký tự.");return;}
+            input.text="";
+            if(!Config.remoteChat&&FarmLocalChat.TryQuickReply(question,Manual,out var answer))
+            {
+                LastReply=answer;
+                LastReplyFromModel=false;
+                history.Add(new ChatMessage{role="user",content=question});
+                history.Add(new ChatMessage{role="assistant",content=answer});
+                TrimHistory();
+                RenderChat();
+                PersistHistory();
+                return;
+            }
+            EnsureLocalChat();
+            chatRoutine=StartCoroutine(Chat(question));
+        }
         IEnumerator Chat(string question)
         {
             busy=true;LastReply="";LastReplyFromModel=false;var payload=new ChatRequest{question=question,context=context,history=history.ToArray()};history.Add(new ChatMessage{role="user",content=question});RenderChat("Đang trả lời…");
@@ -142,7 +162,17 @@ namespace NongTrai
                     if(!localChat.Begin(prompt))history.Add(new ChatMessage{role="assistant",content="AI đang dừng câu trả lời trước. Hãy thử lại sau một chút."});
                     else
                     {
-                        while(!localChat.Finished){string partial=localChat.Read();RenderChat(partial.Length>0?"Trợ lý: "+partial:"Đang trả lời trên máy…");yield return new WaitForSecondsRealtime(.15f);}
+                        string shown=null;
+                        while(!localChat.Finished)
+                        {
+                            string partial=localChat.Read();
+                            if(partial!=shown)
+                            {
+                                RenderChat(partial.Length>0?"Trợ lý: "+partial:"Đang trả lời trên máy…");
+                                shown=partial;
+                            }
+                            yield return new WaitForSecondsRealtime(.05f);
+                        }
                         string answer=localChat.Read(),error=localChat.GenerationError;
                         if(error.Length>0)history.Add(new ChatMessage{role="assistant",content="AI trên máy: "+error});
                         else if(answer.Length>0){LastReply=answer;LastReplyFromModel=true;history.Add(new ChatMessage{role="assistant",content=answer+(sources.Length>0?"\nHướng dẫn liên quan: "+string.Join(" • ",sources):"")});}
