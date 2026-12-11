@@ -1,0 +1,5 @@
+**
+!requirements.txt
+!app/
+!app/*.py
+!app/knowledge.json

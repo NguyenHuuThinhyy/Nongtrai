@@ -1,6 +1,8 @@
 # Tải game — Git main cập nhật Windows 10/12/2026
 
-Bản Windows trong `Windows-LocalAI` được build từ commit `0fafa35`. Chatbot trả lời ngay các câu hỏi phổ biến có trong hướng dẫn và hiển thị dần câu trả lời khi model chạy. APK và các gói Release bên dưới thuộc bản 08/10/2026.
+Bản Windows trong `Windows-LocalAI` được build từ commit `c83fff9`. Chatbot trả lời ngay các câu hỏi phổ biến có trong hướng dẫn và hiển thị dần câu trả lời khi model chạy. APK và các gói Release bên dưới thuộc bản 08/10/2026.
+
+Gói Windows kèm cấu hình Docker và file TAR chứa image FastAPI, Ollama nằm trong [DongGoi](../DongGoi) qua Git LFS. Xem [hướng dẫn Docker](../Backend/DOCKER.md) để chạy backend và kết nối Adafruit IO.
 
 ## Chạy trực tiếp từ checkout main
 

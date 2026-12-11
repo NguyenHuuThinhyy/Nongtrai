@@ -1,14 +1,14 @@
 {
-  "source_commit": "0fafa35eb1f59681873ccc894b144d32385733a7",
+  "source_commit": "c83fff9082c0e34d25df1a875c0a738bc8d826bd",
   "date": "2026-12-10",
   "unity": "6000.3.22f1",
   "scene_sha256": "5665c8e132a60757de69258e23db7b108e5a1ce1b968a46ca0b9e5eab7e94231",
   "copyright": "TriForge",
-  "windows_result": "Succeeded; 0 errors; faster offline chat",
+  "windows_result": "Succeeded; 0 errors; build from c83fff9",
   "android_result": "Not rebuilt for this Windows-only fix; existing APK retained",
   "windows": {
-    "source_commit": "0fafa35eb1f59681873ccc894b144d32385733a7",
-    "bytes": 1265831756,
+    "source_commit": "c83fff9082c0e34d25df1a875c0a738bc8d826bd",
+    "bytes": 1265832124,
     "file_count": 188,
     "files": [
       {
@@ -124,17 +124,17 @@
       {
         "path": "NongTrai_Data/boot.config",
         "bytes": 156,
-        "sha256": "e9b408a67a6c3e18f059ae22aa8d8cfe99c21ca5b94764f093fa059c298e0b91"
+        "sha256": "15a967519c7afed807a1011041ca60af3c42ebd15b80b147ae1a3123542fccdc"
       },
       {
         "path": "NongTrai_Data/globalgamemanagers",
-        "bytes": 710324,
-        "sha256": "9f23a54f52eb8b7fc5960847bb6a0293935d5c982ff0cb74b370a04349c5ce23"
+        "bytes": 710420,
+        "sha256": "677f1c621112a01e740dbd5d9efbea17a09956df77562d461bc624553877b51e"
       },
       {
         "path": "NongTrai_Data/globalgamemanagers.assets",
-        "bytes": 563612,
-        "sha256": "8216dd7e1565291dbad3b621442c1e1e37044d99008745768f4753de30470a3e"
+        "bytes": 563884,
+        "sha256": "b6a03f326e97525aecb65723c03bcef3b7ea2b1d8025f0f988935b1dcca6cc6b"
       },
       {
         "path": "NongTrai_Data/globalgamemanagers.assets.resS",
@@ -144,12 +144,12 @@
       {
         "path": "NongTrai_Data/level0",
         "bytes": 832640,
-        "sha256": "1216cd76ffb5cd98715256f25838fe0113a3a21e40d52fb6eabe4476c4d6b3cf"
+        "sha256": "cd197c1b76bbe404c21b3f45de7a1b420441e4d4d112b49a9d827281b8ddbde8"
       },
       {
         "path": "NongTrai_Data/Managed/Assembly-CSharp.dll",
         "bytes": 871424,
-        "sha256": "1252fc3b673959719a42b49a82eeaf1a4d3ece1cf8d24e9bee9a800a5cd873c9"
+        "sha256": "5ffc138e5f27a99bd9344da76d388fe973bfc7777203c20d6e34d890dcbed4d1"
       },
       {
         "path": "NongTrai_Data/Managed/Midterm2D.dll",
@@ -859,7 +859,7 @@
       {
         "path": "NongTrai_Data/resources.assets",
         "bytes": 34394428,
-        "sha256": "59456c4779d53ee01908080cb3f3aee19507e9abe625256e95f19e39b528504e"
+        "sha256": "7563a22b46a05e3fb4058f51a704556a88be9fcfa72d1dea76048a27218fc3e6"
       },
       {
         "path": "NongTrai_Data/resources.assets.resS",
@@ -889,7 +889,7 @@
       {
         "path": "NongTrai_Data/sharedassets0.assets",
         "bytes": 1902484,
-        "sha256": "0b1b49a1cbe31dd684027678d6fbb42574134526e86900392b75a9f5160b2085"
+        "sha256": "27b682345c7616491dece7f077fcf0d847cdd42b0b4266a5cc1d66e374d630be"
       },
       {
         "path": "NongTrai_Data/sharedassets0.assets.resS",
@@ -958,6 +958,6 @@
     "bytes": 1161801689,
     "sha256": "49176a6a794a50367e073394454eef375d944e54ad61f72b39a71c28a025489d"
   },
-  "runtime_acceptance": "Windows build verified; chat latency not measured",
+  "runtime_acceptance": "Windows package files verified; Docker API and Ollama healthy, Adafruit MQTT connected and chat API verified",
   "physical_android": "not verified"
 }
