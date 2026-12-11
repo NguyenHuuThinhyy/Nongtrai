@@ -1,0 +1,50 @@
+name: crop-harvest
+services:
+  ollama:
+    image: ollama/ollama:0.12.3
+    volumes:
+      - ollama:/root/.ollama
+    environment:
+      OLLAMA_NUM_PARALLEL: "1"
+      OLLAMA_MAX_LOADED_MODELS: "1"
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 5s
+      timeout: 5s
+      retries: 24
+
+  model:
+    image: ollama/ollama:0.12.3
+    entrypoint: ["/bin/sh", "-ec"]
+    command: ['ollama show "$$OLLAMA_MODEL" >/dev/null 2>&1 || ollama pull "$$OLLAMA_MODEL"']
+    environment:
+      OLLAMA_HOST: http://ollama:11434
+      OLLAMA_MODEL: "${OLLAMA_MODEL:-qwen3:1.7b}"
+    depends_on:
+      ollama:
+        condition: service_healthy
+
+  api:
+    build: .
+    ports:
+      - "${FARM_DOCKER_BIND:-127.0.0.1}:8000:8000"
+    environment:
+      FARM_PAIRING_KEY: "${FARM_PAIRING_KEY:?Set FARM_PAIRING_KEY in Backend/.env}"
+      OLLAMA_URL: http://ollama:11434
+      OLLAMA_MODEL: "${OLLAMA_MODEL:-qwen3:1.7b}"
+      ADAFRUIT_IO_USERNAME: "${ADAFRUIT_IO_USERNAME:-}"
+      ADAFRUIT_IO_KEY: "${ADAFRUIT_IO_KEY:-}"
+      ADAFRUIT_IO_PREFIX: "${ADAFRUIT_IO_PREFIX:-farm}"
+    depends_on:
+      model:
+        condition: service_completed_successfully
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import json, urllib.request; assert json.load(urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=4))['model_ready']"]
+      interval: 10s
+      timeout: 6s
+      retries: 12
+
+volumes:
+  ollama:
