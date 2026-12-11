@@ -23,6 +23,16 @@ Windows và Android đã build thành công với 0 lỗi build, sau thay đổi
 ## Build / phát triển
 
 Giữ GGUF gốc trong `Backend/models`, kèm license. Model không commit vào Git; các gói bàn giao LocalAI đóng kèm file này. Source ZIP LocalAI có model và các plugin đã biên dịch, có thể build bằng Unity 6000.3.22f1 mà không cần tải model lại.
+
+Khi clone repository, tải model đã đóng gói bằng Git LFS rồi phục hồi đầu vào cho Unity bằng PowerShell tại thư mục gốc:
+
+```powershell
+git lfs pull --include="Builds/Windows-LocalAI/NongTrai_Data/StreamingAssets/FarmAI/*"
+$ai = 'Builds/Windows-LocalAI/NongTrai_Data/StreamingAssets/FarmAI'
+New-Item -ItemType Directory -Path 'Backend/models' -Force | Out-Null
+Copy-Item "$ai/Qwen3-1.7B-Q4_K_M.gguf" 'Backend/models/'
+Copy-Item "$ai/Qwen3-LICENSE.txt" 'Backend/models/Qwen3-LICENSE'
+```
 Khi mở Source ZIP lần đầu, chọn **Nong Trai → Technology → Prepare local chat model** trước khi Play trong Editor. Build bằng các công cụ của dự án tự thực hiện bước này.
 
 ## Chủ dự án kiểm tra trước khi duyệt
